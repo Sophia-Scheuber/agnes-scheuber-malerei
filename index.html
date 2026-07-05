@@ -1104,7 +1104,21 @@
     .lieblings-inner { grid-template-columns: 1fr; }
     .lieblings-img-wrap { height: 50vh; }
     .kontakt-inner { grid-template-columns: 1fr; }
-    .kontakt-img-wrap { height: 40vh; }
+    .kontakt-img-wrap {
+      height: auto;
+      min-height: 0;
+      padding: 1.5rem 1.5rem 2.8rem;
+    }
+    .kontakt-main-img {
+      height: 54vh;
+      min-height: 360px;
+    }
+    .kontakt-detail-card {
+      left: 0.8rem;
+      bottom: 0.5rem;
+      width: 34%;
+      max-width: 170px;
+    }
     .aktuell-inner { grid-template-columns: 1fr; }
     .masonry { columns: 2; }
     .container { padding: 0 2rem; }
@@ -1265,7 +1279,7 @@
       </div>
       <div class="about-text">
         <span class="section-label fade-up">Über mich</span>
-        <h2 class="section-title fade-up">Ich habe in der Malerei eine tiefe Berufung gefunden.</h2>
+        <h2 class="section-title fade-up">Ich habe in der Malerei eine neue Berufung gefunden.</h2>
         <div class="fade-up" style="margin-top:2rem;">
           <p>Ich habe nach einer neuen Herausforderung gesucht und in der Malerei sehr viel Sinn und Erfüllung gefunden. Dabei darf ich ganz ich selbst sein. Ich kann mich entwickeln, technische Hürden überwinden und am Ende sehen, wie etwas Echtes und Schönes entstanden ist.</p>
           <p>Besonders liebe ich daran die Verbindung aus Kreativität, innerem Ausdruck und dem Arbeiten mit den Händen. Genau diese drei Dinge sind mir wichtig. Sie geben meiner Kunst für mich Tiefe und ein Zuhause.</p>
@@ -1634,6 +1648,7 @@
 </script>
 </body>
 </html>
+
 
 
 
