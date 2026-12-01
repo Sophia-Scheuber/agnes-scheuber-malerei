@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="de">
 <head>
 <meta charset="UTF-8">
@@ -1244,6 +1244,7 @@
   }
 </style>
 <link rel="stylesheet" href="kunstwerke.css">
+<link rel="stylesheet" href="paint-menu.css">
 </head>
 <body>
 
@@ -1251,8 +1252,17 @@
 <nav id="top-nav">
   <img src="agnes-scheuber-logo.svg" alt="Ágnes Scheuber Malerei Logo" class="nav-logo">
   <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menü öffnen">
-    <span>Menü</span>
-    <span class="nav-toggle-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+    <svg class="paint-pot" viewBox="0 0 80 80" aria-hidden="true">
+      <defs><linearGradient id="pot-glaze" x1="0" x2="1"><stop stop-color="#faf8f3"/><stop offset=".65" stop-color="#e8e4d8"/><stop offset="1" stop-color="#c6cbb9"/></linearGradient></defs>
+      <path d="M19 30 C9 3 65 0 62 32" fill="none" stroke="#76995f" stroke-width="3"/>
+      <path d="M15 27 L21 64 Q40 76 60 64 L65 27Z" fill="url(#pot-glaze)" stroke="#76995f" stroke-width="1.7"/>
+      <ellipse cx="40" cy="27" rx="25" ry="9" fill="#a979d2" stroke="#76995f" stroke-width="2"/>
+      <ellipse cx="40" cy="26" rx="20" ry="5" fill="#c9a0ef"/>
+      <path class="pot-small-drip" d="M22 30 Q29 31 32 32 L32 44 Q32 51 37 50 Q42 49 41 43 L41 33 Q47 34 51 32 L51 53 Q51 59 56 57 Q59 56 58 51 L58 30" fill="#a979d2"/>
+      <path d="M27 58 Q38 53 49 59" fill="none" stroke="#f2a84e" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M25 38 L27 51" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+    <span class="paint-button-label" aria-hidden="true">MENÜ</span>
   </button>
   <ul class="nav-links" id="nav-links">
     <li><a href="#aktuell">Aktuell</a></li>
@@ -1738,6 +1748,7 @@
   });
 </script>
 <script src="kunstwerke.js"></script>
+<script src="paint-menu.js"></script>
 </body>
 </html>
 
